@@ -7,14 +7,15 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import { AnimatePresence } from 'motion/react';
 import Navbar from './components/Navbar';
 import ParticleBackground from './components/ParticleBackground';
-import Home from './pages/Home';
-import About from './pages/About';
-import Projects from './pages/Projects';
-import Contact from './pages/Contact';
+import Home from './modules/home/components/Home';
+import About from './modules/about/components/About';
+import Projects from './modules/project/components/Projects';
+import Contact from './modules/contact/components/Contact';
+import NotFound from './modules/not-found/components/NotFound';
 
 function AnimatedRoutes() {
   const location = useLocation();
-  
+
   return (
     <AnimatePresence mode="wait">
       <Routes location={location}>
@@ -22,6 +23,7 @@ function AnimatedRoutes() {
         <Route path="/sobre" element={<About />} />
         <Route path="/projetos" element={<Projects />} />
         <Route path="/contatos" element={<Contact />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     </AnimatePresence>
   );

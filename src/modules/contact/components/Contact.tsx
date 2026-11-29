@@ -1,43 +1,18 @@
 import { motion } from 'motion/react';
-import Layout from '../components/Layout';
-import { Mail, Linkedin, Github, Phone, ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
+import { socialLinks } from '../types/SocialLinks';
+import SEO from '@/src/components/SEO';
+import Layout from '@/src/components/Layout';
 
-const socialLinks = [
-  {
-    name: 'E-mail',
-    value: 'alexandreedgar77@gmail.com',
-    href: 'mailto:alexandreedgar77@gmail.com',
-    icon: <Mail size={22} />,
-    bgColor: 'bg-[#FFC567]'
-  },
-  {
-    name: 'LinkedIn',
-    value: 'edgar-alexandre-0aab0539b',
-    href: 'https://linkedin.com/in/edgar-alexandre-0aab0539b',
-    icon: <Linkedin size={22} />,
-    bgColor: 'bg-[#058CD7]',
-    textColor: 'text-white'
-  },
-  {
-    name: 'GitHub',
-    value: '@edgar-alexandre',
-    href: 'https://github.com/edgar-alexandre',
-    icon: <Github size={22} />,
-    bgColor: 'bg-[#FB7DA8]'
-  },
-  {
-    name: 'Telefone',
-    value: '+244 975 696 347',
-    href: 'tel:+244975696347',
-    icon: <Phone size={22} />,
-    bgColor: 'bg-[#00995E]',
-    textColor: 'text-white'
-  }
-];
 
 export default function Contact() {
   return (
     <Layout>
+      <SEO
+        title="Contato | Edgar Alexandre"
+        description="Fale com Edgar Alexandre para projetos freelance, novos desafios profissionais ou integração em equipas. Disponível em Luanda, Angola."
+        path="/contatos"
+      />
       <div className="max-w-5xl mx-auto">
         <header className="mb-16">
           <div className="inline-block bg-[#FFC567] border-2 border-black px-4 py-1 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] mb-4">
@@ -69,7 +44,7 @@ export default function Contact() {
             >
               <div className="flex justify-between items-start">
                 <div className={`p-3 border-2 border-black rounded-xl shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] ${link.bgColor} ${link.textColor || 'text-black'}`}>
-                  {link.icon}
+                  <link.icon size={22} />
                 </div>
                 <div className="p-2 bg-black text-white rounded-lg group-hover:bg-[#FD5A46] transition-colors">
                   <ArrowUpRight size={20} />

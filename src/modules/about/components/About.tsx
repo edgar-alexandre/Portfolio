@@ -1,9 +1,15 @@
+import SEO from '@/src/components/SEO';
+import Layout from '@/src/components/Layout';
 import { motion } from 'motion/react';
-import Layout from '../components/Layout';
 
 export default function About() {
   return (
     <Layout>
+      <SEO
+        title="Sobre | Edgar Alexandre"
+        description="Conheça a trajetória de Edgar Alexandre: mais de 4 anos de experiência em desenvolvimento web e mobile, APIs escaláveis e deploy com Docker."
+        path="/sobre"
+      />
       <div className="max-w-4xl mx-auto">
         <section className="mb-20">
           <div className="inline-block bg-[#FFC567] border-2 border-black px-4 py-1 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] mb-4">

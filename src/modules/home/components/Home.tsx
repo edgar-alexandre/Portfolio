@@ -1,11 +1,17 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import Layout from '../components/Layout';
 import { ArrowRight, Terminal, Sparkles, Code2, Cpu } from 'lucide-react';
+import Layout from '@/src/components/Layout';
+import SEO from '@/src/components/SEO';
 
 export default function Home() {
   return (
     <Layout>
+      <SEO
+        title="Edgar Alexandre | Desenvolvedor Fullstack & Mobile em Angola"
+        description="Portefólio de Edgar Alexandre, desenvolvedor Fullstack & Mobile em Luanda, Angola. Especialista em Node.js, NestJS, Next.js, React Native e Docker."
+        path="/"
+      />
       <section className="min-h-[75vh] flex flex-col justify-center">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <motion.div
@@ -100,7 +106,7 @@ export default function Home() {
           transition={{ delay: 0.5 }}
           className="mt-16 md:mt-24 bg-[#FFFDF6] border-2 border-black rounded-xl p-4 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex flex-wrap gap-4 items-center justify-around"
         >
-          {['React Native', 'Flutter', 'Next.js', 'NestJS', 'PostgreSQL', 'Docker'].map((tech, idx) => {
+          {['React Native', 'Flutter', 'Next.js', 'NestJS', 'Node.js', 'Express.js', 'PostgreSQL', 'MongoDB', 'Docker'].map((tech, idx) => {
             const colors = ['bg-[#FFC567]', 'bg-[#FB7DA8]', 'bg-[#058CD7]', 'bg-[#FD5A46]', 'bg-[#00995E]', 'bg-[#552CB7]'];
             const textColor = idx === 2 || idx === 4 || idx === 5 ? 'text-white' : 'text-black';
             return (

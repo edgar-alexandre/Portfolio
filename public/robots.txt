@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edgar-alexandre.vercel.app/sitemap.xml

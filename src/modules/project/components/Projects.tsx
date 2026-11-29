@@ -1,47 +1,19 @@
 import { motion } from 'motion/react';
-import Layout from '../components/Layout';
 import { ExternalLink, Globe } from 'lucide-react';
+import { projects } from '../types/Projects';
+import Layout from '@/src/components/Layout';
+import SEO from '@/src/components/SEO';
 
-const projects = [
-  {
-    id: '01',
-    title: 'Buke',
-    tagline: 'Educação Digital com IA',
-    description: 'Aplicativo inovador de educação digital potencializado por inteligência artificial para personalizar rotinas de aprendizagem. Desenvolvido durante minha atuação corporativa como Desenvolvedor Web.',
-    tech: ['React.js', 'Node.js', 'AI Integration', 'Tailwind CSS'],
-    image: 'https://images.unsplash.com/photo-1501504905252-473c47e087f8?q=80&w=1000',
-    link: 'https://buke.ao'
-  },
-  {
-    id: '02',
-    title: 'SmartSMS',
-    tagline: 'Plataforma de SMS & Comunicação',
-    description: 'Plataforma empresarial para envio massivo de SMS, gestão de campanhas de marketing e integração direta de SMS gateways com APIs de clientes terceiros.',
-    tech: ['Node.js', 'Express.js', 'APIs / Gateway', 'PostgreSQL'],
-    image: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1000',
-    link: 'https://smartsms.ao'
-  },
-  {
-    id: '03',
-    title: 'MindCare',
-    tagline: 'Healthcare Ecosystem',
-    description: 'Solução de saúde digital focada em telepsicologia. Arquitetura altamente escalável para gestão de agendamentos e sessões de atendimento em tempo real.',
-    tech: ['React Native', 'Node.js', 'PostgreSQL', 'Docker'],
-    image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1000',
-  },
-  {
-    id: '04',
-    title: 'Encontra Angola',
-    tagline: 'Turismo & Cultura',
-    description: 'Plataforma interativa para exploração de pontos históricos e turísticos baseada em geolocalização e recomendação cultural.',
-    tech: ['React Native', 'Asp.NET', 'Geolocation API'],
-    image: 'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1000',
-  }
-];
+
 
 export default function Projects() {
   return (
     <Layout>
+      <SEO
+        title="Projetos | Edgar Alexandre"
+        description="Projetos em destaque: Fezadas, Buke, SmartSMS, MindCare e Encontra Angola. Plataformas web e mobile feitas com Next.js, NestJS, React Native e mais."
+        path="/projetos"
+      />
       <div className="mb-16">
         <div className="inline-block bg-[#FFC567] border-2 border-black px-4 py-1 rounded-lg shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] mb-3">
           <span className="font-mono text-xs font-black uppercase text-black">// PROJETOS EM DESTAQUE</span>
